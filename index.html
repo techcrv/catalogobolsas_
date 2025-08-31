@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Rackel Carvalho Bolsas</title>
+    <style>
+        /* Estilos gerais */
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #121212; /* Preto escuro */
+            color: #d4a373; /* Dourado */
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Banner */
+        .banner {
+            background-color: #000;
+            color: #d4a373;
+            padding: 50px 0;
+            text-align: center;
+        }
+        .banner h1 {
+            font-family: 'Playfair Display', serif; /* Fonte elegante */
+            font-size: 3.5em;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .banner p {
+            font-size: 1.2em;
+            font-style: italic;
+            margin-top: 10px;
+        }
+
+        /* Container do catálogo */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        /* Card do produto */
+        .product-card {
+            background-color: #000;
+            border: 1px solid #d4a373;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(212, 163, 115, 0.2);
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+        .product-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-bottom: 1px solid #d4a373;
+        }
+        .product-info {
+            padding: 20px;
+        }
+        .product-info h2 {
+            font-family: 'Playfair Display', serif;
+            margin: 10px 0;
+            font-size: 1.8em;
+            color: #d4a373;
+        }
+        .product-info p {
+            margin: 5px 0;
+            color: #ccc;
+        }
+        .product-price {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #f1c40f; /* Dourado mais vivo para o preço */
+            margin-bottom: 15px;
+        }
+
+        /* Opções de cores */
+        .color-options {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 15px;
+        }
+        .color-option {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            border: 2px solid #d4a373;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .color-option:hover {
+            transform: scale(1.15);
+            box-shadow: 0 0 10px rgba(212, 163, 115, 0.7);
+        }
+        
+        /* Classes para as cores */
+        .color-option.black { background-color: #000; }
+        .color-option.gold { background-color: #d4af37; }
+        .color-option.silver { background-color: #c0c0c0; }
+        .color-option.brown { background-color: #654321; }
+        .color-option.white { background-color: #fff; }
+        .color-option.red { background-color: #ff0000; }
+        .color-option.marfin { background-color: #fffff0;}
+        .color-option.nude { background-color: #e3bc9a; }
+        .color-option.pink { background-color: #ffc0cb; }
+        .color-option.brown { background-color: #654321; }
+        .color-option.gray { background-color: #808080; }
+        .color-option.military-green { background-color: #4b5320; }
+        .color-option.lilac { background-color: #c8a2c8; }
+        .color-option.blue { background-color: #0000ff; }
+        .xolor-option.orange { background-color: #ffa500; }
+        .color-option.green { background-color: #008000; }
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    justify-items: center; /* Centraliza os cards no grid */
+}
+
+@media (max-width: 600px) {
+    .container {
+        grid-template-columns: 1fr;
+        width: 100%;
+        margin: 20px auto;
+        gap: 18px;
+    }
+    .product-card {
+        max-width: 95vw;
+    }
+}
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="banner">
+    <h1>Rackel Carvalho Bolsas</h1>
+    <p>Qualidade, elegância e exclusividade em cada peça.</p>
+</div>
+
+<div class="container">
+    <div class="product-card">
+        <img src="images/bolsa-1.jpg" alt="Bolsa Modelo A">
+        <div class="product-info">
+            <h2>Bolsa Elegance</h2>
+            <p>Kit com 3 Bolsas Femininas – Tote, Tiracolo e Carteira, ideal para qualquer ocasião.</p>
+            <p class="product-price">R$ 169,90</p>
+            <div class="color-options">
+                <div class="color-option black" title="Preto"></div>
+                <div class="color-option brown" title="marrom"></div>
+                <div class="color-option white" title="Branco"></div>
+                <div class="color-option pink" title="Rosa"></div>
+                <div class="color-option nude" title="Nude"></div>
+                <div class="color-option red" title="Vermelho"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <img src="images/bolsa-2.jpg" alt="Bolsa Modelo B">
+        <div class="product-info">
+            <h2>Clutch de Festa</h2>
+            <p>Bolsa Feminina Transversal E Mão Elegante.</p>
+            <p class="product-price">R$ 69,90</p>
+            <div class="color-options">
+                <div class="color-option gray" title="Cinza"></div>
+                <div class="color-option black" title="Preto"></div>
+                <div class="color-option lilac" title="Lilás"></div>
+                <div class="color-option blue" title="Azul"></div>
+                <div class="color-option military-green" title="Verde Militar"></div>
+                <div class="color-option white" title="Branco"></div>
+                <div class="color-option brown" title="Marrom"></div>
+                <div class="color-option nude" title="Nude"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="product-card"> 
+        <img src="images/bolsa-3.jpg" alt="Bolsa Modelo C">
+        <div class="product-info">
+            <h2>Bolsa Casual</h2>
+            <p>Bolsa Feminina Média Casual, ideal para o dia a dia.</p>
+            <p class="product-price">R$ 109,90</p>
+            <div class="color-options">
+                <div class="color-option green" title="Verde"></div>
+                <div class="color-option brown" title="Marrom"></div>
+                <div class="color-option pink" title="Rosa"></div>
+                <div class="color-option blue" title="azul"></div>
+                <div class="color-option orange" title="Laranja"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <img src="images/bolsa-4.jpg" alt="Bolsa Modelo D">
+        <div class="product-info"> 
+            <h2>Bolsa Elegance</h2>
+            <p>Kit 2 Bolsas Femininas Transversal De Ombro</p>
+            <p class="product-price">R$ 149,90</p>
+            <div class="color-options">
+                <div class="color-option pink" title="Rose"></div>
+                <div class="color-option black" title="Preto"></div>
+                <div class="color-option white" title="Branco"></div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="product-card">
+        <img src="images/bolsa-5.jpg" alt="Bolsa Modelo E">
+        <div class="product-info">
+            <h2>Bolsa Elegance</h2>
+            <p>Kit Bolsas De Luxo Feminina</p>
+            <p class="product-price">R$ 189,90</p>
+            <div class="color-options">
+                <div class="color-option black" title="Preto"></div>
+                <div class="color-option white" title="Branco"></div>
+                <div class="color-option marfin" title="Marfim"></div>
+                <div class="color-option brown" title="Marrom"></div>
+                <div class="color-option nude" title="Nude"></div>
+                <div class="color-option pink" title="Rosa"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <img src="images/bolsa-6.jpg" alt="Bolsa Modelo F">
+        <div class="product-info">
+            <h2>Bolsa Casual</h2>
+            <p>Bolsa Transversal, ideal para o dia a dia</p>
+            <p class="product-price">R$ 69,90</p>
+            <div class="color-options">
+            <div class="color-option pink" title="Rosa"></div>
+            <div class="color-option white" title="Branco"></div>
+            <div class="color-option green" title="Verde"></div>
+            <div class="color-option Nude" title="Nude"></div>
+            <div class="color-option red" title="Vermelho"></div>
+        </div>
+    </div>
+
+                
+            </div>
+        </div>
+    </div>
+    
+    </div>
+
+</body>
+</html>   
